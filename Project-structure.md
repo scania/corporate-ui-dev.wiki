@@ -6,11 +6,13 @@ When you clone corporate-ui-dev you will get the following folders together with
 corporate-ui-dev
 ├── public
 ├── src
+│   └── components
+│   └── themes
 └── utils
 ```
 
 * **public** - contains configuration for storybook
-* **src** - contains stencil components scripts and scss for the themes styling
+* **src** - components scripts and themes styling
 * **utils** - contains three files: 
     - `define.js` - a helper to make it possible to import components as a module in another project
     - `storybook_template.js` - a set of functions to define storybook template setup (a copy from storybook core)
