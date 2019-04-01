@@ -16,10 +16,10 @@
 | alert | :heavy_check_mark:  |  |
 | contact-us | :heavy_check_mark:  |  |
 | cookie-message | :heavy_check_mark:  |  |
-| file-upload | :heavy_check_mark:  |  |
+| file-upload | :warning: |  |
 | find-a-dealer | :heavy_check_mark:  |  |
 | fullscreen | :heavy_check_mark:  |  |
-| list-group | :heavy_check_mark:  |  |
+| list-group | :heavy_check_mark:  | :warning: |
 | login | :heavy_check_mark:  |  |
 | main-hero | :heavy_check_mark:  |  |
 | map-card | :heavy_check_mark:  |  |
