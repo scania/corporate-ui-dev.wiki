@@ -12,7 +12,7 @@
 | header  | :heavy_check_mark:  | :heavy_check_mark: |
 | footer  | :heavy_check_mark:  | :heavy_check_mark: |
 | social-media | :heavy_check_mark:  | :heavy_check_mark: |
-| navigation | :heavy_check_mark:  | :warning: | sub-navigation needed |
+| navigation | :heavy_check_mark:  | :warning: | sub-navigation required |
 | content | :heavy_check_mark:  | :heavy_check_mark: |
 | theme | :heavy_check_mark:  | :heavy_check_mark: |
 | alert | :heavy_check_mark:  |  |
