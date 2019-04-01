@@ -1,3 +1,5 @@
+## Corporate UI components
+
 :heavy_check_mark: ready 
 
 :warning: under review / experimental
@@ -5,7 +7,7 @@
 :no_entry: deprecated
 
 
-| Component  | Corporate UI 3.5.2 | Corporate UI 4.0.0 | Notes |
+| Component  | 3.5.2 | 4.0.0 | Notes |
 | --- | --- | --- | --- |
 | header  | :heavy_check_mark:  | :heavy_check_mark: |
 | footer  | :heavy_check_mark:  | :heavy_check_mark: |
