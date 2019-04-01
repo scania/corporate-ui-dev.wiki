@@ -11,12 +11,12 @@ corporate-ui-dev
 └── utils
 ```
 
-* **public** - contains configuration for storybook
-* **src** - components scripts and themes styling
+* **public** - contains configuration for the documentation site. We use [Storybook](https://storybook.js.org) to generate the code samples, APIs and general info.
+* **src** - components scripts and themes styling.
 * **utils** - contains three files: 
-    - `define.js` - a helper to make it possible to import components as a module in another project
-    - `storybook_template.js` - a set of functions to define storybook template setup (a copy from storybook core)
-    - `themes.js` - a script to build the themes styling as the first step before component's compilation
+    - `define.js` - a helper to make it possible to import components as a module in another project.
+    - `storybook_template.js` - a set of functions to define storybook template setup (a copy from storybook core).
+    - `themes.js` - a script to build the themes styling as the first step before component's compilation.
 
 
 ## Compilation files
