@@ -1,0 +1,31 @@
+| Component  | Corporate UI 3.5.2 | Corporate UI 4.0.0 |
+| --- | --- | --- |
+| header  | :heavy_check_mark:  | :heavy_check_mark: |
+| footer  | :heavy_check_mark:  | :heavy_check_mark: |
+| social-media | :heavy_check_mark:  | :heavy_check_mark: |
+| navigation | :heavy_check_mark:  | :heavy_check_mark: |
+| content | :heavy_check_mark:  | :heavy_check_mark: |
+| theme | :heavy_check_mark:  | :heavy_check_mark: |
+| alert | :heavy_check_mark:  |  |
+| contact-us | :heavy_check_mark:  |  |
+| cookie-message | :heavy_check_mark:  |  |
+| file-upload | :heavy_check_mark:  |  |
+| find-a-dealer | :heavy_check_mark:  |  |
+| fullscreen | :heavy_check_mark:  |  |
+| list-group | :heavy_check_mark:  |  |
+| login | :heavy_check_mark:  |  |
+| main-hero | :heavy_check_mark:  |  |
+| map-card | :heavy_check_mark:  |  |
+| map | :heavy_check_mark:  |  |
+| modal | :heavy_check_mark:  |  |
+| progress-bar | :heavy_check_mark:  |  |
+| rich-media | :heavy_check_mark:  |  |
+| select | :heavy_check_mark:  |  |
+| teaser | :heavy_check_mark:  |  |
+| text-and-image | :heavy_check_mark:  |  |
+| tiled-display | :heavy_check_mark:  |  |
+| card |  | :heavy_check_mark: |
+| card |  | :heavy_check_mark: |
+| card |  | :heavy_check_mark: |
+| card |  | :heavy_check_mark: |
+| card |  | :heavy_check_mark: |
