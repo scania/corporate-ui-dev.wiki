@@ -23,7 +23,7 @@ corporate-ui-dev
 
 When you start the project by doing `npm start` it will run the compilation in the following orders:
 
-* clean all compiled folders
+* clean all compiled folders, specifically `.build, .storybook, dist`
 * start `utils/theme.js` and generate themes files in `src/theme.built`
 * build stencil components and output in `.build`
 * copy some of the stencil components script from `.build` to `dist`
