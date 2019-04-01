@@ -21,7 +21,7 @@ corporate-ui-dev
 
 ## Compilation files
 
-When you start the project by doing `npm start` it will run the compilation in the following orders:
+When you start the project by doing `npm start` it will run the gulp tasks configured in `gulpfile.babel.js` in the following orders:
 
 * clean all compiled folders, specifically `.build, .storybook, dist`
 * start `utils/theme.js` and generate themes files in `src/theme.built`
