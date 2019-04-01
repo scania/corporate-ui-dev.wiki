@@ -5,12 +5,12 @@
 :no_entry: deprecated
 
 
-| Component  | Corporate UI 3.5.2 | Corporate UI 4.0.0 |
-| --- | --- | --- |
+| Component  | Corporate UI 3.5.2 | Corporate UI 4.0.0 | Notes |
+| --- | --- | --- | --- |
 | header  | :heavy_check_mark:  | :heavy_check_mark: |
 | footer  | :heavy_check_mark:  | :heavy_check_mark: |
 | social-media | :heavy_check_mark:  | :heavy_check_mark: |
-| navigation | :heavy_check_mark:  | :heavy_check_mark: |
+| navigation | :heavy_check_mark:  | :warning: | sub-navigation needed |
 | content | :heavy_check_mark:  | :heavy_check_mark: |
 | theme | :heavy_check_mark:  | :heavy_check_mark: |
 | alert | :heavy_check_mark:  |  |
