@@ -1,6 +1,6 @@
 ## Source files
 
-When you clone corporate-ui-dev you will get the following folders together with other configuration files.
+You will get the following folders together with other configuration files when you clone corporate-ui-dev:
 
 ```html
 corporate-ui-dev
