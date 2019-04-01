@@ -1,3 +1,10 @@
+:heavy_check_mark: ready 
+
+:warning: under review / experimental
+
+:no_entry: deprecated
+
+
 | Component  | Corporate UI 3.5.2 | Corporate UI 4.0.0 |
 | --- | --- | --- |
 | header  | :heavy_check_mark:  | :heavy_check_mark: |
@@ -24,8 +31,11 @@
 | teaser | :heavy_check_mark:  |  |
 | text-and-image | :heavy_check_mark:  |  |
 | tiled-display | :heavy_check_mark:  |  |
-| card |  | :heavy_check_mark: |
-| card |  | :heavy_check_mark: |
-| card |  | :heavy_check_mark: |
-| card |  | :heavy_check_mark: |
-| card |  | :heavy_check_mark: |
+| card |  | :warning: |
+| code-sample |  | :heavy_check_mark: |
+| column |  | :warning: |
+| container |  | :warning: |
+| hello-world |  | :heavy_check_mark: |
+| icon |  | :heavy_check_mark: |
+| router-navigation |  | :warning: |
+| row |  | :warning: |
