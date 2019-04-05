@@ -11,5 +11,5 @@ Footer | :heavy_check_mark: | :heavy_check_mark: | :red_circle: | :red_circle: |
 Social media | :heavy_check_mark: | :heavy_check_mark: | :red_circle: | :red_circle: |
 Navigation | :heavy_check_mark: | :heavy_check_mark: | :red_circle: | :red_circle: |
 Content | :heavy_check_mark: | :heavy_check_mark: | :red_circle: | :red_circle: |
-Theme | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
+Theme | :heavy_check_mark: | :heavy_check_mark: | :red_circle: | :red_circle: | 
 
