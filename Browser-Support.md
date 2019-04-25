@@ -1,7 +1,9 @@
 ## Browser test
 
 ❌ components not rendered
+
 🔴 rendered with styling error
+
 ✔️ rendered and worked as expected
 
 Component | Chrome | Firefox | IE11 | Edge | Safari
