@@ -11,8 +11,9 @@
 
 :no_entry: : deprecated from 3.5.3
 
+Report issues [here](https://github.com/scania/corporate-ui-dev/issues/new/choose)
 
-| Component  | Ux | UI 4.0.0.alpha.1 | Storybook | Docs 4.0.0 | Docs 3.5.2 |
+| Component  | Ux | UI | Storybook | Docs 4.0.0 | Docs 3.5.2 |
 | --- | --- | --- | --- | --- | --- |
 | C-header | 🔨  | 🔨 | [Link](https://static.scania.com/build/global/4.0.0-alpha.1/www/index.html?selectedKind=Components&selectedStory=Header&full=0&addons=0&stories=1&panelRight=0) | 🔨  | [Link](https://scania.github.io/corporate-ui-docs/developer/bootstrap-original-docs.html#corporate-header) |
 | C-Footer| 🔨  | 🔨   | [Link](https://static.scania.com/build/global/4.0.0-alpha.1/www/index.html?selectedKind=Components&selectedStory=Footer&full=0&addons=0&stories=1&panelRight=0) | 🔨  | [Link](https://scania.github.io/corporate-ui-docs/developer/bootstrap-original-docs.html#corporate-footer) |
