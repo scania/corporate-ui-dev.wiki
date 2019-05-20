@@ -9,7 +9,6 @@ This wiki contains additional development information for corporate-ui-dev.
 *  [NPM](https://www.npmjs.com/package/corporate-ui-dev) page
 
 Examples
-*  [Get started page](https://scania.github.io/corporate-ui-labs/sample-applications/HTML/get-started.html)
 *  [Sample Page](https://codepen.io/corporate-ui/pen/OYmqpr) on codepen
 *  [Angular Example](https://github.com/scania/corporate-ui-angular) Repo
 *  [React Example](https://github.com/scania/corporate-ui-react) Repo
