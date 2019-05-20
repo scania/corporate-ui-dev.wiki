@@ -3,6 +3,7 @@ This wiki contains additional development information for corporate-ui-dev.
 
 *  [Project structure](https://github.com/scania/corporate-ui-dev/wiki/Project-structure)
 *  [Components library](https://static.scania.com/build/global/4.0.0-alpha.1/www/index.html)
+*  [Sample Page](https://codepen.io/corporate-ui/pen/OYmqpr) on codepen
 *  [Component Status](https://github.com/scania/corporate-ui-dev/wiki/Component-status)
 *  Contribution Guide Lines (Coming)
 *  [Browser Support](https://github.com/scania/corporate-ui-dev/wiki/Browser-support)
