@@ -4,7 +4,7 @@ This wiki contains additional development information for corporate-ui-dev.
 *  [Project structure](https://github.com/scania/corporate-ui-dev/wiki/Project-structure)
 *  [Components library](https://static.scania.com/build/global/4.0.0-alpha.1/www/index.html)
 *  [Component Status](https://github.com/scania/corporate-ui-dev/wiki/Component-status)
-*  Contribution Guide Lines (Coming)
+*  [Contribution Guide Lines](https://github.com/scania/corporate-ui-dev/blob/master/CONTRIBUTING.md)
 *  [Browser Support](https://github.com/scania/corporate-ui-dev/wiki/Browser-support)
 *  [NPM](https://www.npmjs.com/package/corporate-ui-dev) page
 
