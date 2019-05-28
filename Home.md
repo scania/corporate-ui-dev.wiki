@@ -12,3 +12,6 @@ Examples
 *  [Sample Page](https://codepen.io/corporate-ui/pen/OYmqpr) on codepen
 *  [Angular Example](https://github.com/scania/corporate-ui-angular) Repo
 *  [React Example](https://github.com/scania/corporate-ui-react) Repo
+
+Production version using Polymer
+* [3.5.3](https://static.scania.com/)
