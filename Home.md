@@ -14,5 +14,5 @@ Examples
 *  [React Example](https://github.com/scania/corporate-ui-react) Repo
 
 Production version using Polymer
-* [Github 3.5.3](https://github.com/scania/corporate-ui)
-* [Docs 3.5.3](https://static.scania.com)
+* [Github 3.5.X](https://github.com/scania/corporate-ui)
+* [Docs 3.5.X](https://static.scania.com)
