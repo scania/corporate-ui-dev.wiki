@@ -16,3 +16,6 @@ Examples
 Production version using Polymer
 * [Github 3.5.x](https://github.com/scania/corporate-ui)
 * [Docs 3.5.x](https://static.scania.com)
+
+Contact us
+* [Slack](corporate-ui.slack.com)
