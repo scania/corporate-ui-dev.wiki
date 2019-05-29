@@ -2,7 +2,7 @@ Welcome to the corporate-ui-dev wiki!
 This wiki contains additional development information for corporate-ui-dev.
 
 *  [Project structure](https://github.com/scania/corporate-ui-dev/wiki/Project-structure)
-*  [Components library](https://static.scania.com/build/global/4.0.0-alpha.1/www/index.html)
+*  [Components library](https://d1kybmg72qo0dt.cloudfront.net/build/global/branch/master/www/index.html)
 *  [Component Status](https://github.com/scania/corporate-ui-dev/wiki/Component-status)
 *  [Contribution Guide Lines](https://github.com/scania/corporate-ui-dev/blob/master/CONTRIBUTING.md)
 *  [Browser Support](https://github.com/scania/corporate-ui-dev/wiki/Browser-support)
