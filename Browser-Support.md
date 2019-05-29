@@ -13,5 +13,5 @@ Footer | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_c
 Social media | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 Navigation | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 Content | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-Theme | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
+Theme | :heavy_check_mark: | :heavy_check_mark: | 🔴 | 🔴 | 
 
