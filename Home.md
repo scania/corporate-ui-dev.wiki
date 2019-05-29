@@ -18,4 +18,4 @@ Production version using Polymer
 * [Docs 3.5.x](https://static.scania.com)
 
 Contact us
-* [Slack](corporate-ui.slack.com)
+* [Slack](https://corporate-ui.slack.com)
