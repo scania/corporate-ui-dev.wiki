@@ -7,6 +7,7 @@ This wiki contains additional development information for corporate-ui-dev.
 *  [Contribution Guide Lines](https://github.com/scania/corporate-ui-dev/blob/master/CONTRIBUTING.md) (Under Development)
 *  [Browser Support](https://github.com/scania/corporate-ui-dev/wiki/Browser-support)
 *  [NPM](https://www.npmjs.com/package/corporate-ui-dev) page
+*  [Releases](https://github.com/scania/corporate-ui-dev/releases)
 
 Examples
 *  [Sample Page](https://codepen.io/corporate-ui/pen/OYmqpr) on codepen
