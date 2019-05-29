@@ -14,7 +14,7 @@
 | social-media | :heavy_check_mark:  | :heavy_check_mark: |
 | navigation | :heavy_check_mark:  | :heavy_check_mark: | 
 | content | :heavy_check_mark:  | :heavy_check_mark: |
-| theme | :heavy_check_mark:  | :heavy_check_mark: |
+| theme | - | :heavy_check_mark: |
 | alert | :heavy_check_mark:  |  |
 | contact-us | :heavy_check_mark:  |  |
 | cookie-message | :heavy_check_mark:  |  |
