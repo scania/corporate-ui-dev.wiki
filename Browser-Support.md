@@ -19,6 +19,6 @@ Theme | :heavy_check_mark: | :heavy_check_mark: | 🔴* | 🔴* |
 ### Internet Explorer & Edge
 
 Internet Explorer 11+ is supported. Known issues in Internet Explorer & Edge:
-- CSS variable in the bootstrap setting is partially supported.
+- CSS variable in the bootstrap setting is partially supported. 
 - There is an error warning in the browser console that frequently appears after refreshing the page [Issue #149](https://github.com/scania/corporate-ui-dev/issues/149)
 
