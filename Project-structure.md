@@ -1,22 +1,23 @@
 ## Source files
 
-You will get the following folders together with other configuration files when you clone corporate-ui-dev:
+You will get the following folders and files together with other configuration files when you clone corporate-ui-dev:
 
 ```html
 corporate-ui-dev
 ├── public
 ├── src
 │   └── components
-│   └── themes
+│   └── global.ts
+│   └── store.ts
+│   └── unittest.ts
 └── utils
 ```
 
 * **public** - contains configuration for the documentation site. We use [Storybook](https://storybook.js.org) to generate the code samples, APIs and general info.
-* **src** - components scripts and themes styling.
-* **utils** - contains three files: 
-    - `define.js` - a helper to make it possible to import components as a module in another project.
+* **src** - components scripts.
+* **utils** - contains two files: 
+    - `index.js` - a helper to make it possible to import components as a module in another project.
     - `storybook_template.js` - a set of functions to define storybook template setup (a copy from storybook core).
-    - `themes.js` - a script to build the themes styling as the first step before component's compilation.
 
 
 ## Compilation files
@@ -24,7 +25,6 @@ corporate-ui-dev
 When you start the project by doing `npm start` it will run the gulp tasks configured in `gulpfile.babel.js` in the following orders:
 
 * clean all compiled folders, specifically `.build, .storybook, dist`
-* start `utils/theme.js` and generate themes files in `src/theme.built`
 * build stencil components and output in `.build`
 * copy some of the stencil components script from `.build` to `dist`
 * copy `utils/define.js` to `dist`
