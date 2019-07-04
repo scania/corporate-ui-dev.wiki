@@ -8,7 +8,7 @@ This wiki contains additional development information for corporate-ui-dev.
 *  [Browser support](https://github.com/scania/corporate-ui-dev/wiki/Browser-support)
 
 ### Recent updates
-*  [Components library](https://d1kybmg72qo0dt.cloudfront.net/build/global/branch/master/www/index.html)
+*  [Components library (Master branch)](https://d1kybmg72qo0dt.cloudfront.net/build/global/branch/master/www/index.html)
 *  [Component status](https://github.com/scania/corporate-ui-dev/wiki/Component-status)
 *  [NPM package](https://www.npmjs.com/package/corporate-ui-dev)
 *  [Releases](https://github.com/scania/corporate-ui-dev/releases)
