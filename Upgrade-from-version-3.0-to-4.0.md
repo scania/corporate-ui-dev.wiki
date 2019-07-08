@@ -19,6 +19,8 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 2. **Use Scania theme to implement Scania looks and feel**
 
    In the new version, set Scania theme in the c-theme component. Theme is available as a separate package you need to install in your project.
+   *  [Scania theme repository](https://github.com/scania/scania-theme)
+   *  [Scania theme on NPM](https://www.npmjs.com/package/scania-theme)
 
 ## Known issues when using CUI 3.x together with CUI 4.0
 
