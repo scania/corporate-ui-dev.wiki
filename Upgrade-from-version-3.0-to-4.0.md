@@ -1,0 +1,38 @@
+A major change in version 4.0 is that we moved from Polymer to Stencil. In the new setup, we also use different name for the web components. And the way the styling set is also changed.
+
+See the codepen full example on how to run corporate-ui 4.0 alpha together with corporate-ui 3.5.3: <br/>
+https://codepen.io/corporate-ui/full/pXxGoZ
+
+## Breaking changes
+
+1. **Naming convention**
+
+   In corporate-ui 4.0 the naming of components has been changed:
+   * c-corporate-header >> c-header
+   * c-main-navigation >> c-navigation
+   * c-main-content >> c-content
+   * c-corporate-footer>> c-footer
+   * c-social-media is deprecated, use c-icon instead to generate social media on footer
+
+   Check out all components in corporate-ui 4.0 [here](https://d1kybmg72qo0dt.cloudfront.net/build/global/branch/master/www/index.html?selectedKind=Info&selectedStory=Corporate%20UI&full=0&addons=0&stories=1&panelRight=0)
+
+2. **Use Scania theme to implement Scania looks and feel**
+
+   In the new version, set Scania theme in the c-theme component. Theme is available as a separate package you need to install in your project.
+
+## Known issues when using CUI 3.x together with CUI 4.0
+
+1. **Bootstrap styles**
+
+   In the new setup, you can enable Bootstrap 4 by setting global attribute to true in the c-theme component. 
+   
+   `<c-theme name='scania' global='true'></c-theme>`
+
+   Since Bootstrap 3 is embedded in the CUI 3.x script, you need to disable global attribute in order to not interfere with CUI 3.x styling.
+
+   `<c-theme name='scania'></c-theme>`
+
+2. **The use of c-main-navigation and c-header**
+
+   It is important to use header and navigation with a same version. For example, if you use c-main-navigation from CUI 3.x then you need to use c-corporate-header from CUI 3.x as the header.
+
