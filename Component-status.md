@@ -11,7 +11,7 @@
 | --- | --- | --- | --- |
 | header  | :heavy_check_mark:  | :heavy_check_mark: |
 | footer  | :heavy_check_mark:  | :heavy_check_mark: |
-| social-media | :heavy_check_mark:  | :no_entry: | Can be found as part of c-icon component
+| social-media | :heavy_check_mark:  | :no_entry: | Refactored as c-icon component
 | navigation | :heavy_check_mark:  | :heavy_check_mark: | 
 | content | :heavy_check_mark:  | :heavy_check_mark: |
 | theme | - | :heavy_check_mark: |
