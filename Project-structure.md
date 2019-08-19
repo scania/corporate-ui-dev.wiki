@@ -27,7 +27,7 @@ When you start the project by doing `npm start` it will run the gulp tasks confi
 * clean all compiled folders, specifically `.build, .storybook, dist`
 * build stencil components and output in `.build`
 * copy some of the stencil components script from `.build` to `dist`
-* copy `utils/define.js` to `dist`
+* copy `utils/index.js` to `dist`
 * start webpack stream for storybook and compile all bundles into `.storybook`
 * start the server with `.storybook` as the source folder in the address `http://localhost:1337`
 * start gulp watches task to watch for changes
