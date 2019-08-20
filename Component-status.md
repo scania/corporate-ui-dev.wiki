@@ -7,7 +7,7 @@
 :no_entry: deprecated
 
 
-| Component  | 3.5.2 | 4.0.0 | Notes |
+| Component  | 3.5.2 | 4.0.0-alpha.4 | Notes |
 | --- | --- | --- | --- |
 | header  | :heavy_check_mark:  | :heavy_check_mark: |
 | footer  | :heavy_check_mark:  | :heavy_check_mark: |
