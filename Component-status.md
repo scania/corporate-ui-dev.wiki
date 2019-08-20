@@ -1,10 +1,13 @@
 ## Corporate UI components
 
-:heavy_check_mark: ready 
+[Components library (Master branch)](https://d1kybmg72qo0dt.cloudfront.net/build/global/branch/master/www/index.html)
 
-:warning: under review / experimental
 
-:no_entry: deprecated
+| Tag | Description |
+| --- | --- |
+| :heavy_check_mark: | ready  |
+| :warning: | under review / experimental |
+| :no_entry: | deprecated |
 
 
 | Component  | 3.5.2 | 4.0.0-alpha.3 | Notes |
