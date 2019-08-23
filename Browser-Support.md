@@ -6,7 +6,7 @@
 
 ## Desktop browsers
 
-Component | Chrome | Firefox | IE11+ | Edge | Safari
+Component | Chrome | Firefox | IE11 | Edge | Safari
  --- | --- | --- | --- | --- | ---
 Header | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 Footer | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
