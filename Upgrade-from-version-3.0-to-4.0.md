@@ -38,3 +38,7 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 
    It is important to use header and navigation with a same version. For example, if you use c-main-navigation from CUI 3.x then you need to use c-corporate-header from CUI 3.x as the header.
 
+3. Internet Explorer
+
+   There are few styling issues in Internet Explorer when you run both Corporate UI 3.x and 4.x in one page.
+
