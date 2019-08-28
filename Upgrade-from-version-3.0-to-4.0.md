@@ -1,4 +1,4 @@
-A major change in version 4.0 is that we moved from Polymer to Stencil. In the new setup, we also use different name for the web components. And the way the styling set is also changed.
+A major change in version 4.0 is that we moved from Polymer to Stencil. In the new setup, we also use different name for the custom elements. And the way the styling generated is also changed.
 
 See the codepen full example on how to run corporate-ui 4.0 alpha together with corporate-ui 3.5.3: <br/>
 https://codepen.io/corporate-ui/full/pXxGoZ
@@ -7,12 +7,12 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 
 1. **Naming convention**
 
-   In corporate-ui 4.0 the naming of components has been changed:
+   In corporate-ui 4.0 the naming of custom elements has been changed:
    * c-corporate-header >> c-header
    * c-main-navigation >> c-navigation
    * c-main-content >> c-content
    * c-corporate-footer>> c-footer
-   * c-social-media is deprecated, use c-icon instead to generate social media on footer
+   * c-social-media is deprecated, use c-icon instead to generate social media icons
 
    Check out all components in corporate-ui 4.0 [here](https://d1kybmg72qo0dt.cloudfront.net/build/global/branch/master/www/index.html?selectedKind=Info&selectedStory=Corporate%20UI&full=0&addons=0&stories=1&panelRight=0)
 
@@ -30,7 +30,7 @@ https://codepen.io/corporate-ui/full/pXxGoZ
    
    `<c-theme name='scania' global='true'></c-theme>`
 
-   Since Bootstrap 3 is embedded in the CUI 3.x script, you need to disable global attribute in order to not interfere with CUI 3.x styling.
+   If you are still using Corporate UI 3.x and wants to add Corporate UI 4.x on top of it, you need to disable global attribute in order to not interfere with CUI 3.x styling.
 
    `<c-theme name='scania'></c-theme>`
 
@@ -42,3 +42,6 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 
    There are few styling issues in Internet Explorer when you run both Corporate UI 3.x and 4.x in one page.
 
+4. Scania UI components styling
+
+   In Corporate UI 4.x, the styling for Bootstrap classes is added gradually. Follow the latest update [here](https://github.com/scania/scania-theme/issues/11).
