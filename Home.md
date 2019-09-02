@@ -6,7 +6,7 @@ This wiki contains additional development information for corporate-ui-dev.
 *  [Apply styling theme](https://github.com/scania/scania-theme/blob/master/README.md)
 *  [Contribution guidelines](https://github.com/scania/corporate-ui-dev/blob/master/CONTRIBUTING.md)
 *  [Browser support](https://github.com/scania/corporate-ui-dev/wiki/Browser-support)
-*  [Upgrade from 3.0 to 4.0](https://github.com/scania/corporate-ui-dev/wiki/Upgrade-from-version-3.0-to-4.0)
+*  [Upgrade from 3.x to 4.x](https://github.com/scania/corporate-ui-dev/wiki/Upgrade-from-version-3.x-to-4.x)
 
 ### Recent updates
 *  [Components library (Master branch)](https://d1kybmg72qo0dt.cloudfront.net/build/global/branch/master/www/index.html)
