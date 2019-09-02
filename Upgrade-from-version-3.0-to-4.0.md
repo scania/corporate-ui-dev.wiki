@@ -44,4 +44,4 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 
 4. **Scania UI components styling**
 
-   In Corporate UI 4.x, the styling for Bootstrap classes is added gradually. Follow the latest update [here](https://github.com/scania/scania-theme/issues/11).
+   In Corporate UI 4.x, the styling for Bootstrap classes is added gradually. Follow the latest update [here](https://github.com/scania/scania-theme/projects/1).
