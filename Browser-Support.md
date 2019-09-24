@@ -13,11 +13,11 @@ Footer | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_c
 Social media | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 Navigation | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 Content | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-Theme | :heavy_check_mark: | :heavy_check_mark: | 🔴* | 🔴* | 
+Theme | :heavy_check_mark: | :heavy_check_mark: | 🔴* | :heavy_check_mark: | 
 
 
 ### Internet Explorer & Edge
 
-Internet Explorer 11+ is supported. Known issues in Internet Explorer & Edge:
-- CSS variable in the bootstrap setting is partially supported. We tried our best to provide fallbacks on colors but if you found a bug please report an issue [here](https://github.com/scania/corporate-ui-dev/issues/new/choose).
+Internet Explorer 11+ is supported. Known issues in Internet Explorer:
+- CSS variable is partially supported. We tried our best to provide fallbacks on colors for IE browsers but if you found a bug please report an issue [here](https://github.com/scania/corporate-ui-dev/issues/new/choose).
 
