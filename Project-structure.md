@@ -16,7 +16,7 @@ corporate-ui-dev
 * **public** - contains configuration for the documentation site. We use [Storybook](https://storybook.js.org) to generate the code samples, APIs and general info.
 * **src** - components scripts.
 * **utils** - contains two files: 
-    - `index.js` - a helper to make it possible to import components as a module in another project.
+    - `index.js` - a helper to make it possible to import components as a module in another project and enables the theme from the theme package when the store is ready.
     - `storybook_template.js` - a set of functions to define storybook template setup (a copy from storybook core).
 
 
