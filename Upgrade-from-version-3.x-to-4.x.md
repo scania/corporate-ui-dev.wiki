@@ -1,6 +1,6 @@
 A major change in version 4.0 is that we moved from Polymer to Stencil. In the new setup, we also use different name for the custom elements. And the way the styling generated is also changed.
 
-See the codepen full example on how to run corporate-ui 4.0 together with corporate-ui 3.5.3: <br/>
+See the codepen full example on how to run Corporate-ui 4.0 together with Corporate-ui 3.5.3: <br/>
 https://codepen.io/corporate-ui/full/pXxGoZ
 
 ## Breaking changes
