@@ -10,14 +10,14 @@
 | :no_entry: | deprecated |
 
 
-| Component  | 3.5.2 | 4.0.0-alpha.3 | Notes |
+| Component  | 3.5.2 | 4.0.0-Beta | Notes |
 | --- | --- | --- | --- |
 | header  | :heavy_check_mark:  | :heavy_check_mark: |
 | footer  | :heavy_check_mark:  | :heavy_check_mark: |
 | social-media | :heavy_check_mark:  | :no_entry: | Refactored as c-icon component
 | navigation | :heavy_check_mark:  | :heavy_check_mark: | 
 | content | :heavy_check_mark:  | :heavy_check_mark: |
-| theme | - | :heavy_check_mark: |
+| theme | - | :heavy_check_mark: | New component for applying theme
 | alert | :heavy_check_mark:  |  |
 | contact-us | :heavy_check_mark:  |  |
 | cookie-message | :heavy_check_mark:  |  |
