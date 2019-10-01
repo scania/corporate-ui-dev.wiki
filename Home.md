@@ -1,5 +1,5 @@
-Welcome to the corporate-ui-dev wiki!
-This wiki contains additional development information for corporate-ui-dev.
+# Welcome to the Corporate-UI 4 wiki!
+This wiki contains additional information Structure, Migration, Status and so on for corporate-ui 4.
 
 ### Development guides
 *  [Project structure](https://github.com/scania/corporate-ui-dev/wiki/Project-structure)
