@@ -2,6 +2,7 @@
 
 [Components library (Master branch)](https://d1kybmg72qo0dt.cloudfront.net/build/global/branch/master/www/index.html)
 
+- _List do not include Bootstrap 4 components_
 
 | Tag | Description |
 | --- | --- |
