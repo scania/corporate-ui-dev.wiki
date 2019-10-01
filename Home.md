@@ -20,9 +20,9 @@ This wiki contains additional development information for corporate-ui-dev.
 *  [NPM package](https://www.npmjs.com/package/scania-theme)
 
 ### Examples
-*  [Simple HTML Page](https://codepen.io/corporate-ui/pen/OYmqpr) on codepen
-*  [Angular Example](https://github.com/scania/corporate-ui-angular) Repo
-*  [React Example](https://github.com/scania/corporate-ui-react) Repo
+*  [Simple HTML Page](https://codepen.io/corporate-ui/pen/OYmqpr)
+*  [Angular Example](https://github.com/scania/corporate-ui-angular)
+*  [React Example](https://github.com/scania/corporate-ui-react)
 
 ### Production version using Polymer
 * <a href="Https://static.scania.com" target="_blank">Docs 3.5.x</a>
