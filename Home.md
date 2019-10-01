@@ -20,8 +20,8 @@ This wiki contains additional development information for corporate-ui-dev.
 *  [React Example](https://github.com/scania/corporate-ui-react) Repo
 
 ### Production version using Polymer
-* [Github 3.5.x](https://github.com/scania/corporate-ui)
-* [Docs 3.5.x](https://static.scania.com)
+* <a href="https://github.com/scania/corporate-ui" target="_blank">Github 3.5.x</a>
+* <a href="Https://static.scania.com" target="_blank">Docs 3.5.x</a>
 
 ### Contact us
 * [Slack](https://corporate-ui.slack.com)
