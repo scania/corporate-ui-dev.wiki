@@ -45,3 +45,25 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 4. **Scania UI components styling**
 
    In Corporate UI 4.x, the styling for Bootstrap classes is added gradually. Follow the latest update [here](https://github.com/scania/scania-theme/projects/1).
+
+5. **Icon component**
+
+   Icons are available as a component. FontAwesome has been removed from Corporate UI and is replaced by a set of icons 
+  that can be used with c-icon components. The icon library now contains a limited set of icons. More icons will be added  
+  to the collection in the future.
+```html
+<c-footer>
+  <a href='/' slot='social-items'>
+    <c-icon name='youtube'>
+  </c-icon></a>
+  <a href='/' slot='social-items'>
+    <c-icon name='twitter'>
+  </c-icon></a>
+  <a href='/' target='_blank' slot='social-items'>
+    <c-icon name='linkedin'>
+  </c-icon></a>
+
+  <a href='/cookies' slot='items'>Cookies</a>
+  <a href='/contact-us' target='_blank' slot='items'>Contact us</a>
+</c-footer>
+```
