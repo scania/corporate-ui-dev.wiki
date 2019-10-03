@@ -37,6 +37,7 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 2. **The use of c-main-navigation and c-header**
 
    It is important to use header and navigation with a same version. For example, if you use c-main-navigation from CUI 3.x then you need to use c-corporate-header from CUI 3.x as the header.
+Version 4.x:
 ```html
 <c-header site-name='Application' short-name='App'>
   <a href='/' slot='items'>global</a>
@@ -52,6 +53,27 @@ https://codepen.io/corporate-ui/full/pXxGoZ
     <a href='/about2' slot='primary-items'>About 2</a>
   </c-navigation>
 </c-navigation>
+```
+Version 3.5.x
+```html
+<c-corporate-header site-name="Application" short-name="My app" site-url="/">
+  <nav-item location="#">Global</nav-item>
+  <nav-item location="#">Scania</nav-item>
+</c-corporate-header>
+
+<c-main-content>
+  <c-main-navigation>
+    <primary-items>
+      <nav-item location="#">Home</nav-item>
+      <nav-item location="#">About</nav-item>
+        <sub-navigation caption="About">
+          <nav-item location="#">About 1</nav-item>
+          <nav-item location="#">About 2</nav-item>
+        </sub-navigation>
+      </nav-item>
+    </primary-items>
+  </c-main-navigation>
+</c-main-navigation>
 ```
 
 3. **Internet Explorer**
@@ -83,3 +105,4 @@ https://codepen.io/corporate-ui/full/pXxGoZ
   <a href='/contact-us' target='_blank' slot='items'>Contact us</a>
 </c-footer>
 ```
+
