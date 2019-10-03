@@ -37,6 +37,22 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 2. **The use of c-main-navigation and c-header**
 
    It is important to use header and navigation with a same version. For example, if you use c-main-navigation from CUI 3.x then you need to use c-corporate-header from CUI 3.x as the header.
+```html
+<c-header site-name='Application' short-name='App'>
+  <a href='/' slot='items'>global</a>
+  <a href='/' slot='items'>scania</a>
+</c-header>
+
+<c-navigation>
+  <a href='/home' slot='primary-items'>home</a>
+  <a href='/about' slot='primary-items' active=''>about</a>
+
+  <c-navigation slot='sub' target='/about' active=''>
+    <a href='/about' slot='primary-items' active=''>About 1</a>
+    <a href='/about2' slot='primary-items'>About 2</a>
+  </c-navigation>
+</c-navigation>
+```
 
 3. **Internet Explorer**
 
