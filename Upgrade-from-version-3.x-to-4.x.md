@@ -19,8 +19,34 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 2. **Use Scania theme to implement Scania looks and feel**
 
    In the new version, set Scania theme in the c-theme component. Theme is available as a separate package you need to install in your project.
+
+   `<c-theme name='scania' global='true'></c-theme>`
+
    *  [Scania theme repository](https://github.com/scania/scania-theme)
    *  [Scania theme on NPM](https://www.npmjs.com/package/scania-theme)
+
+   In Corporate UI 4.x, the styling for Bootstrap classes is added gradually. Follow the latest update [here](https://github.com/scania/scania-theme/projects/1).
+
+4. **Icon component**
+
+   Icons are available as a component. FontAwesome has been removed from Corporate UI and is replaced by a set of icons that can be used with c-icon components. The icon library now contains a limited set of icons. More icons will be added to the collection in the future.
+
+```html
+<c-footer>
+  <a href='/' slot='social-items'>
+    <c-icon name='youtube'>
+  </c-icon></a>
+  <a href='/' slot='social-items'>
+    <c-icon name='twitter'>
+  </c-icon></a>
+  <a href='/' target='_blank' slot='social-items'>
+    <c-icon name='linkedin'>
+  </c-icon></a>
+
+  <a href='/cookies' slot='items'>Cookies</a>
+  <a href='/contact-us' target='_blank' slot='items'>Contact us</a>
+</c-footer>
+```
 
 ## Known issues when using CUI 3.x together with CUI 4.0
 
@@ -79,30 +105,4 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 3. **Internet Explorer**
 
    There are few styling issues in Internet Explorer when you run both Corporate UI 3.x and 4.x in one page.
-
-4. **Scania UI components styling**
-
-   In Corporate UI 4.x, the styling for Bootstrap classes is added gradually. Follow the latest update [here](https://github.com/scania/scania-theme/projects/1).
-
-5. **Icon component**
-
-   Icons are available as a component. FontAwesome has been removed from Corporate UI and is replaced by a set of icons 
-  that can be used with c-icon components. The icon library now contains a limited set of icons. More icons will be added  
-  to the collection in the future.
-```html
-<c-footer>
-  <a href='/' slot='social-items'>
-    <c-icon name='youtube'>
-  </c-icon></a>
-  <a href='/' slot='social-items'>
-    <c-icon name='twitter'>
-  </c-icon></a>
-  <a href='/' target='_blank' slot='social-items'>
-    <c-icon name='linkedin'>
-  </c-icon></a>
-
-  <a href='/cookies' slot='items'>Cookies</a>
-  <a href='/contact-us' target='_blank' slot='items'>Contact us</a>
-</c-footer>
-```
 
