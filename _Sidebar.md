@@ -1,0 +1,1 @@
+[Component Status](https://github.com/scania/corporate-ui-dev/wiki/Component-status)
