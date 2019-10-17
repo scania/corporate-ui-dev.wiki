@@ -31,22 +31,34 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 
    Icons are available as a component. FontAwesome has been removed from Corporate UI and is replaced by a set of icons that can be used with c-icon components. The icon library now contains a limited set of icons. More icons will be added to the collection in the future.
 
-```html
-<c-footer>
-  <a href='/' slot='social-items'>
-    <c-icon name='youtube'>
-  </c-icon></a>
-  <a href='/' slot='social-items'>
-    <c-icon name='twitter'>
-  </c-icon></a>
-  <a href='/' target='_blank' slot='social-items'>
-    <c-icon name='linkedin'>
-  </c-icon></a>
+   Social media component has been deprecated. To use it in the footer, use c-icon instead.
 
-  <a href='/cookies' slot='items'>Cookies</a>
-  <a href='/contact-us' target='_blank' slot='items'>Contact us</a>
-</c-footer>
-```
+   ```html
+   <c-footer>
+     <a href='/' slot='social-items'>
+       <c-icon name='youtube'></c-icon>
+     </a>
+     <a href='/' slot='social-items'>
+       <c-icon name='twitter'></c-icon>
+     </a>
+     <a href='/' target='_blank' slot='social-items'>
+       <c-icon name='linkedin'></c-icon>
+     </a>
+
+     <a href='/cookies' slot='items'>Cookies</a>
+     <a href='/contact-us' target='_blank' slot='items'>Contact us</a>
+   </c-footer>
+   ```
+
+5. **Dealer header component**
+
+   Dealer header is now available as a separate component. Previously, it was used as a variation in the c-corporate-header. See the example below to add dealer header in a page:
+   ```html
+   <c-dealer-header site-name='Bilmetro' short-name='Bilmetro' site-url='/' logo='https://scania.github.io/corporate-ui-docs/images/bilmetro-logo.png'>
+     <a href='/' slot='items'>Configurator</a>
+   </c-dealer-header>
+   ```
+
 
 ## Known issues when using CUI 3.x together with CUI 4.0
 
@@ -66,18 +78,18 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 - **Version 4.x:**
 ```html
 <c-header site-name='Application' short-name='App'>
-<a href='/' slot='items'>global</a>
-<a href='/' slot='items'>scania</a>
+  <a href='/' slot='items'>global</a>
+  <a href='/' slot='items'>scania</a>
 </c-header>
 
 <c-navigation>
-<a href='/home' slot='primary-items'>home</a>
-<a href='/about' slot='primary-items' active=''>about</a>
+  <a href='/home' slot='primary-items'>home</a>
+  <a href='/about' slot='primary-items' active=''>about</a>
 
-<c-navigation slot='sub' target='/about' active=''>
-  <a href='/about' slot='primary-items' active=''>About 1</a>
-  <a href='/about2' slot='primary-items'>About 2</a>
-</c-navigation>
+  <c-navigation slot='sub' target='/about' active=''>
+    <a href='/about' slot='primary-items' active=''>About 1</a>
+    <a href='/about2' slot='primary-items'>About 2</a>
+  </c-navigation>
 </c-navigation>
 ```
    - **Version 3.5.x**
