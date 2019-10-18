@@ -28,7 +28,7 @@ This wiki contains additional information Structure, Migration, Status and so on
 *  [Vue](https://github.com/scania/corporate-ui-vue)
 
 ### Production version using Polymer
-* <a href="Https://static.scania.com Target='_blank'">Docs 3.5.x</a>
+* <a href="Https://static.scania.com Target="_blank">Docs 3.5.x</a>
 * <a href="https://github.com/scania/corporate-ui" target="_blank">Github 3.5.x</a>
 
 ### Contact us
