@@ -29,7 +29,7 @@ https://codepen.io/corporate-ui/full/pXxGoZ
 
 4. **Icon component**
 
-   Icons are available as a component. FontAwesome has been removed from Corporate UI and is replaced by a set of icons that can be used with c-icon components. The icon library now contains a limited set of icons. More icons will be added to the collection in the future.
+   Icons are available as a component. **FontAwesome has been removed from Corporate UI and is replaced by a set of icons that can be used with c-icon components.** The icon library now contains a limited set of icons. More icons will be added to the collection in the future.
 
    Social media component has been deprecated. To use it in the footer, use c-icon instead.
 
