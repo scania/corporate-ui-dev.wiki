@@ -8,7 +8,8 @@
 | --- | --- |
 | :heavy_check_mark: | ready  |
 | :warning: | under review / experimental |
-| :no_entry: | deprecated |
+| :no_entry: | deprecated | 
+| :question: | considering |
 
 
 | Component  | 3.5.2 | 4.0.0 | Notes |
@@ -21,23 +22,23 @@
 | content | :heavy_check_mark:  | :heavy_check_mark: |
 | theme | - | :heavy_check_mark: | New component for applying theme
 | alert | :heavy_check_mark:  | :no_entry: |
-| contact-us | :heavy_check_mark:  |  |
-| cookie-message | :heavy_check_mark:  |  |
-| file-upload | :warning: |  |
-| find-a-dealer | :heavy_check_mark:  |  |
-| fullscreen | :heavy_check_mark:  |  |
+| contact-us | :heavy_check_mark:  | :no_entry: |
+| cookie-message | :heavy_check_mark:  | :question: |
+| file-upload | :warning: | :question: |
+| find-a-dealer | :heavy_check_mark:  | :no_entry: |
+| fullscreen | :heavy_check_mark:  | :question: |
 | list-group | :heavy_check_mark:  | :no_entry: |
-| login | :heavy_check_mark:  |  |
-| main-hero | :heavy_check_mark:  |  |
-| map-card | :heavy_check_mark:  |  |
-| map | :heavy_check_mark:  |  |
+| login | :heavy_check_mark:  | :question: |
+| main-hero | :heavy_check_mark:  | :no_entry: |
+| map-card | :heavy_check_mark:  | :no_entry: |
+| map | :heavy_check_mark:  | :no_entry: |
 | modal | :heavy_check_mark:  | :no_entry: |
-| progress-bar | :heavy_check_mark:  |  |
-| rich-media | :heavy_check_mark:  |  |
-| select | :heavy_check_mark:  |  |
-| teaser | :heavy_check_mark:  |  |
-| text-and-image | :heavy_check_mark:  |  |
-| tiled-display | :heavy_check_mark:  |  |
+| progress-bar | :heavy_check_mark:  | :no_entry: |
+| rich-media | :heavy_check_mark:  |:no_entry:  |
+| select | :heavy_check_mark:  | :no_entry: |
+| teaser | :heavy_check_mark:  | :no_entry: |
+| text-and-image | :heavy_check_mark:  | :no_entry: |
+| tiled-display | :heavy_check_mark:  | :no_entry: |
 | code-sample |  | :heavy_check_mark: |
 | hello-world |  | :heavy_check_mark: |
 | icon |  | :heavy_check_mark: |
