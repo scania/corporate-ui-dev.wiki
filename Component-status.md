@@ -1,6 +1,7 @@
 ## Corporate UI components
 
 [Components library (Master branch)](https://d1kybmg72qo0dt.cloudfront.net/build/global/branch/master/www/index.html)
+Last updated : November 5, 2019
 
 - _List do not include Bootstrap 4 components_
 
