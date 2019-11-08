@@ -28,7 +28,7 @@
 | find-a-dealer | :heavy_check_mark:  | :no_entry: |
 | fullscreen | :heavy_check_mark:  | :question: |
 | list-group | :heavy_check_mark:  | :no_entry: |
-| login | :heavy_check_mark:  | :question: |
+| login | :heavy_check_mark:  | :question: | Will be refactored as a template
 | main-hero | :heavy_check_mark:  | :no_entry: |
 | map-card | :heavy_check_mark:  | :no_entry: |
 | map | :heavy_check_mark:  | :no_entry: |
