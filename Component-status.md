@@ -15,7 +15,7 @@
 | Component  | 3.5.2 | 4.0.0 | Notes |
 | --- | --- | --- | --- |
 | header  | :heavy_check_mark:  | :heavy_check_mark: |
-| dealer-header  | -  | :warning: | Previously part of c-corporate-header in version 3
+| dealer-header  | -  | :heavy_check_mark: | Previously part of c-corporate-header in version 3
 | footer  | :heavy_check_mark:  | :heavy_check_mark: |
 | social-media | :heavy_check_mark:  | :no_entry: | Refactored as c-icon component
 | navigation | :heavy_check_mark:  | :heavy_check_mark: | 
