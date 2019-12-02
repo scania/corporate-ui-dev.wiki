@@ -9,8 +9,7 @@ This wiki contains additional information Structure, Migration, Status and so on
 *  [Upgrade from 3.x to 4.x](https://github.com/scania/corporate-ui-dev/wiki/Upgrade-from-version-3.x-to-4.x)
 
 ### Recent updates
-*  [Components library (Latest version)](https://static.scania.com/build/global/4.0.0-beta.3/www/index.html)
-*  [Components library (Master branch)](https://d1kybmg72qo0dt.cloudfront.net/build/global/branch/master/www/index.html)
+*  [Components library (Latest version)](https://scania.github.io/corporate-ui-site/info/corporateui)
 *  [Component status](https://github.com/scania/corporate-ui-dev/wiki/Component-status)
 *  [Browser support](https://github.com/scania/corporate-ui-dev/wiki/Browser-support)
 *  [NPM package](https://www.npmjs.com/package/corporate-ui-dev)
