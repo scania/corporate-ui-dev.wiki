@@ -11,38 +11,46 @@
 - Clone the Corporate UI Dev repo and install package dependencies: 
 ```shell
 git clone https://github.com/scania/corporate-ui-dev.git
-cd path/to/corporate-ui-dev
+cd corporate-ui-dev
 npm i
 ```
 
-### Sync with theme project
-
-- Clone scania-theme repo and install package dependencies: 
+- Clone scania theme and install all dependencies:
 ```shell
 git clone https://github.com/scania/scania-theme.git
-cd /path/to/scania-theme
+cd scania-theme
+npm i
+npm start
+```
+
+### Running demo and sync with theme project
+
+1. Clone and install all dependencies from the [demo page](https://github.com/scania/corporate-ui-site)
+```shell
+git clone https://github.com/scania/corporate-ui-site.git
+cd corporate-ui-site
 npm i
 ```
-- Create a global symlink for `scania-theme` project. A symlink, short for symbolic link, is a shortcut that points to another directory or file on your syste. Go to scania-theme folder and do `npm link`
-- Start the local scania-theme setup by running `npm start`
-- Tell `corporate-ui-dev` to use the global symlink with `npm link scania-theme`
-
-[Read more about Scania theme](https://github.com/scania/scania-theme)
-
+2. Create npm links of **Corporate Ui** and **Scania theme**
 ```shell
-cd /path/to/scania-theme
+cd ../corporate-ui-dev
 npm link
-npm start
-
-cd path/to/corporate-ui-dev
-npm link scania-theme
-npm start
+cd ../scania-theme
+npm link
 ```
 
-### Running demo
+3. Add links to **Corporate Ui** and **Scania theme**
+```shell
+cd corporate-ui-site
+npm link corporate-ui-dev
+npm link scania-theme
+```
 
-- Start the local setup by running `npm start`
-- Open your browser and go to [http://localhost:1337](http://localhost:1337)
+4. Start demo
+```shell
+npm start
+```
+Visit http://localhost:1337/corporate-ui-site/
 
 ### Running test
 
